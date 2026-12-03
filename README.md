@@ -7,6 +7,7 @@
 Building secure, scalable web applications, RESTful APIs, payment integrations, and cloud-native platforms from **Kigali, Rwanda**.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-theonahimana.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://theonahimana.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tnahimana1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tnahimana1/)
 [![Electrix](https://img.shields.io/badge/Company-Electrix%20Ltd-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://electrix.rw)
 [![X](https://img.shields.io/badge/X-@tnahimana1-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tnahimana1)
 
@@ -84,6 +85,6 @@ I am a **Full-Stack Web Developer and Cloud Technical Lead** with **5+ years of 
 
 💬 **Open to full-stack web engineering collaborations, technical consulting, and cloud architecture projects.**
 
-[Website](https://theonahimana.com) · [Electrix](https://electrix.rw) · [X / Twitter](https://x.com/tnahimana1)
+[Website](https://theonahimana.com) · [LinkedIn](https://www.linkedin.com/in/tnahimana1/) · [Electrix](https://electrix.rw) · [X / Twitter](https://x.com/tnahimana1)
 
 </div>
